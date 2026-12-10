@@ -1,0 +1,20 @@
+{
+  "project": "Учебная сверка строк ОСР, без назначения сейсмичности площадки",
+  "projectDate": "2026-12-09",
+  "decisions": [
+    {
+      "code": "СП 14.13330.2018",
+      "edition": "Редакция с изменением № 5, приказ Минстроя России от 11.09.2026 № 600/пр",
+      "effectiveFrom": "2026-10-12",
+      "clause": "Приложение А, Республика Северная Осетия — Алания, строки Владикавказ и Беслан",
+      "sourceUrl": "https://www.kontur-extern.ru/info/normativ/document/9/500250-svod-pravil-stroitelstvo-v-seysmicheskikh-rayonakh-aktualizirovannaya-redaktsiya-snip-ii-7",
+      "textFile": "osr-table.txt",
+      "sha256": "46F309DDFBE2A16E6995E553E4B007CCB0E11205F9A81E75ECABCE6FAE025BC3",
+      "firstLine": 2,
+      "lastLine": 3,
+      "basis": "Сверка табличной строки и порядка граф A/B/C",
+      "adopted": "Результат сверки строки: Владикавказ 8/9/10, Беслан 8/9/9 баллов. Выбор карты и параметров площадки остаётся открытым.",
+      "modelField": "Паспорт площадки, фоновые данные. Ввод в динамическое загружение не выполняется."
+    }
+  ]
+}

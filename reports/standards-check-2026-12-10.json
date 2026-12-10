@@ -1,0 +1,361 @@
+{
+    "baselineDate":  "2026-12-09",
+    "documents":  [
+                      {
+                          "code":  "СП 14.13330.2018",
+                          "card":  "https://protect.gost.ru/sp/details/434451e0-4b21-4371-8d57-555efedac3f6",
+                          "checkedUtc":  "2026-12-10T05:40:10.2609993Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №5",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/1e3483b6-14f5-4655-91ea-66e54927884b"
+                                          },
+                                          {
+                                              "entry":  "Изменение №0",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/5b167dc2-dbf5-47a8-b786-7bb660dfdc36"
+                                          },
+                                          {
+                                              "entry":  "Изменение №3",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/5c13c882-d9e1-45db-961b-ad5c0fc8c420"
+                                          },
+                                          {
+                                              "entry":  "Изменение №4",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/625a9ee3-c446-4886-af7a-08691970a308"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/9d29f4a1-f04b-48d0-8a99-576772f82d10"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/ab064e98-6e41-4684-a046-e817d739afc8"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Строительство в сейсмических районах"
+                      },
+                      {
+                          "code":  "СП 47.13330.2016",
+                          "card":  "https://protect.gost.ru/sp/details/43541aa6-a35d-430a-86ca-55600fb1b4ee",
+                          "checkedUtc":  "2026-12-10T05:40:11.2902990Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/1ed7a3a9-258e-4b7a-b16a-504dbe4931f9"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Инженерные изыскания для строительства. Основные положения"
+                      },
+                      {
+                          "code":  "СП 22.13330.2016",
+                          "card":  "https://protect.gost.ru/sp/details/71e96332-a446-4a15-87a0-2db895479f61",
+                          "checkedUtc":  "2026-12-10T05:40:11.5731337Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №4",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/0740ce13-a382-4885-90d3-4299aeef083f"
+                                          },
+                                          {
+                                              "entry":  "Изменение №5",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/194e6d28-d3f1-4702-af90-ba4378e5f815"
+                                          },
+                                          {
+                                              "entry":  "Поправка",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/376cbcc8-fb7a-4e26-aafb-38cadc130fb7"
+                                          },
+                                          {
+                                              "entry":  "Изменение №3",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/559bec13-0aef-4b90-8466-76fa8ea964d5"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/988d285b-c82a-4e3c-9681-26714fe1b765"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/acbefdee-0a55-4893-8bd6-1571c0034b40"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Основания зданий и сооружений"
+                      },
+                      {
+                          "code":  "СП 16.13330.2017",
+                          "card":  "https://protect.gost.ru/sp/details/43076552-945c-4733-81c2-cfbe454e1d6d",
+                          "checkedUtc":  "2026-12-10T05:40:11.8613923Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №6",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/1da35018-6e02-4f71-8c05-86324f163164"
+                                          },
+                                          {
+                                              "entry":  "Изменение №4",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/23cdc499-3beb-4a85-ac81-bd597e04c427"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/41b92572-1512-4998-af5f-368b80c2b4d8"
+                                          },
+                                          {
+                                              "entry":  "Поправка",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/7645d386-fb8d-46a8-8029-d7c0065d778b"
+                                          },
+                                          {
+                                              "entry":  "Изменение №3",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/86c1bc25-3c5b-437d-9719-1a702daa8338"
+                                          },
+                                          {
+                                              "entry":  "Поправка",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/8b1aa3ce-b4f8-43e3-b505-468f831198af"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/a7c44cdb-28a1-4927-a2cd-0fc390f104ac"
+                                          },
+                                          {
+                                              "entry":  "Поправка",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/b1e672d4-dd1c-4dd5-9cb5-4a7602b696e9"
+                                          },
+                                          {
+                                              "entry":  "Поправка",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/cf6f6cbe-9b98-4467-be32-4c3f276cfaa8"
+                                          },
+                                          {
+                                              "entry":  "Изменение №5",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/eef23a02-f562-4212-870b-7ce867aa056e"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Стальные конструкции"
+                      },
+                      {
+                          "code":  "СП 63.13330.2018",
+                          "card":  "https://protect.gost.ru/sp/details/8b67e228-0c9f-4a62-b562-964b3a58c667",
+                          "checkedUtc":  "2026-12-10T05:40:12.1433291Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/807cb2a7-bc6d-412a-9551-8ef3927f1fea"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/8b98e8e6-6de7-458a-9f42-4a644f5dce46"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Бетонные и железобетонные конструкции. Основные положения"
+                      },
+                      {
+                          "code":  "СП 24.13330.2021",
+                          "card":  "https://protect.gost.ru/sp/details/1e90a34c-6379-4236-8256-38be93e29766",
+                          "checkedUtc":  "2026-12-10T05:40:12.4203366Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/192cb623-dac7-46a0-b920-b822a5c4fc05"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/1a7502b3-91f5-41f3-ad1d-911d802cc3ea"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Свайные фундаменты"
+                      },
+                      {
+                          "code":  "СП 115.13330.2016",
+                          "card":  "https://protect.gost.ru/sp/details/2457c79d-2b1d-44f6-b6b2-373b4c2bff39",
+                          "checkedUtc":  "2026-12-10T05:40:12.6966348Z",
+                          "status":  "card_matches",
+                          "changes":  [
+
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Геофизика опасных природных воздействий"
+                      },
+                      {
+                          "code":  "СП 116.13330.2012",
+                          "card":  "https://protect.gost.ru/sp/details/d7248e34-f532-42ee-bac9-01cd468ec8dc",
+                          "checkedUtc":  "2026-12-10T05:40:12.9655497Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/98baa3ea-a3fb-4239-b9ed-d277eb04ed81"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/ade6e097-44bd-4308-b7bb-a90dd54a890d"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Инженерная защита территорий, зданий и сооружений от опасных геологических процессов. Основные положения"
+                      },
+                      {
+                          "code":  "ГОСТ 27751-2014",
+                          "card":  "https://protect.gost.ru/gost/details/e4eba4be-53ab-4df2-ac3e-2bf10c2bea35",
+                          "checkedUtc":  "2026-12-10T05:40:13.2440040Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Поправка",
+                                              "url":  "https://protect.gost.ru/gost/changesdetails/0cc74a18-ccd9-4abc-b1d2-5f8cec5166e1"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/gost/changesdetails/8205b7cf-dc31-41c7-a2e7-aecdc7a5cf07"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Надежность строительных конструкций и оснований. Основные положения"
+                      },
+                      {
+                          "code":  "СП 283.1325800.2016",
+                          "card":  "https://protect.gost.ru/sp/details/b407a483-5c0a-41d6-89ba-4b32ce33dda7",
+                          "checkedUtc":  "2026-12-10T05:40:13.5128463Z",
+                          "status":  "card_matches",
+                          "changes":  [
+
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Объекты строительные повышенной ответственности. Правила сейсмического микрорайонирования"
+                      },
+                      {
+                          "code":  "СП 20.13330.2016",
+                          "card":  "https://protect.gost.ru/sp/details/bac9e1fe-45f1-401b-8e32-949f4ee27821",
+                          "checkedUtc":  "2026-12-10T05:40:13.7821061Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №5",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/0d7e172f-7dbd-4f77-bd6d-5a66ca26f9ef"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/1a5a6ff2-93a4-40b0-bc97-526e12b60445"
+                                          },
+                                          {
+                                              "entry":  "Изменение №4",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/2bfd1441-d243-49cf-a5a8-5c34de838b95"
+                                          },
+                                          {
+                                              "entry":  "Изменение №3",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/7e4074b2-defc-467a-861c-53dcb95aee65"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/ae4e2b57-6316-413c-95df-e6dc33f3e616"
+                                          },
+                                          {
+                                              "entry":  "Изменение №6",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/e26e8b63-c763-4846-a800-a2a79586c725"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Нагрузки и воздействия"
+                      },
+                      {
+                          "code":  "СП 131.13330.2025",
+                          "card":  "https://protect.gost.ru/sp/details/0634a74e-9f91-4571-82a8-b04c3a9b6c99",
+                          "checkedUtc":  "2026-12-10T05:40:14.0613077Z",
+                          "status":  "card_matches",
+                          "changes":  [
+
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Строительная климатология"
+                      },
+                      {
+                          "code":  "СП 15.13330.2020",
+                          "card":  "https://protect.gost.ru/sp/details/88d859d2-0687-4825-9d5a-004160dce187",
+                          "checkedUtc":  "2026-12-10T05:40:14.3365500Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/f73de534-f2be-416e-9ae9-2ac67ceee5e8"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Каменные и армокаменные конструкции"
+                      },
+                      {
+                          "code":  "СП 64.13330.2017",
+                          "card":  "https://protect.gost.ru/sp/details/cbac2ac8-70ea-4899-9b3b-1c402a1260d0",
+                          "checkedUtc":  "2026-12-10T05:40:14.6118354Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №3",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/41901cab-8286-4611-91ef-7c78d9f34622"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/5e06b8aa-b2ea-448c-a80b-1da32ce068c1"
+                                          },
+                                          {
+                                              "entry":  "Изменение №4",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/b5542d34-122f-4a6e-b8c6-1f82e70f7f92"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/c6c981ba-c0bf-4afa-ac07-eabd982940ca"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Деревянные конструкции"
+                      },
+                      {
+                          "code":  "СП 385.1325800.2018",
+                          "card":  "https://protect.gost.ru/sp/details/5d0f0c4e-7b85-4918-a149-39b6958f1537",
+                          "checkedUtc":  "2026-12-10T05:40:14.8908898Z",
+                          "status":  "card_matches",
+                          "changes":  [
+                                          {
+                                              "entry":  "Изменение №4",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/574da109-2cc6-4835-868a-776338de5893"
+                                          },
+                                          {
+                                              "entry":  "Изменение №5",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/9959032e-4b15-428d-a8e1-bd67341e2d78"
+                                          },
+                                          {
+                                              "entry":  "Изменение №1",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/d49d6cc2-e77d-4716-8673-d47893accf20"
+                                          },
+                                          {
+                                              "entry":  "Изменение №3",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/e8bf130e-d3bc-4c4e-b8dd-fa48d0f6ba90"
+                                          },
+                                          {
+                                              "entry":  "Изменение №2",
+                                              "url":  "https://protect.gost.ru/sp/changesdetails/fbdadf09-4df7-453b-956a-31d0f28a1815"
+                                          }
+                                      ],
+                          "detail":  "",
+                          "comparison":  "Card metadata only. Read applicable clauses and verify effective dates.",
+                          "title":  "Защита зданий и сооружений от прогрессирующего обрушения. Правила проектирования. Основные положения"
+                      }
+                  ]
+}

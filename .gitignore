@@ -1,0 +1,9 @@
+.runtime/
+runs/
+work/
+__pycache__/
+Interop.*.dll
+*.tmp
+*.log
+.env
+.env.*

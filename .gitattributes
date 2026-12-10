@@ -1,0 +1,7 @@
+* text=auto
+*.md text eol=lf
+*.json text eol=lf
+*.cs text eol=lf
+*.ps1 text eol=crlf
+# Preserve exact bytes of excerpts referenced by SHA-256.
+examples/*.txt -text

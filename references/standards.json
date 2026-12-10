@@ -1,0 +1,273 @@
+{
+  "checkedOn": "2026-12-09",
+  "documents": [
+    {
+      "code": "СП 14.13330.2018",
+      "title": "Строительство в сейсмических районах",
+      "scope": "сейсмика, площадка и расчётная модель",
+      "card": "https://protect.gost.ru/sp/details/434451e0-4b21-4371-8d57-555efedac3f6",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №0",
+        "Изменение №5",
+        "Изменение №4",
+        "Изменение №3",
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "25.11.2018",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/1e3483b6-14f5-4655-91ea-66e54927884b",
+        "https://protect.gost.ru/sp/changesdetails/5b167dc2-dbf5-47a8-b786-7bb660dfdc36",
+        "https://protect.gost.ru/sp/changesdetails/5c13c882-d9e1-45db-961b-ad5c0fc8c420",
+        "https://protect.gost.ru/sp/changesdetails/625a9ee3-c446-4886-af7a-08691970a308",
+        "https://protect.gost.ru/sp/changesdetails/9d29f4a1-f04b-48d0-8a99-576772f82d10",
+        "https://protect.gost.ru/sp/changesdetails/ab064e98-6e41-4684-a046-e817d739afc8"
+      ]
+    },
+    {
+      "code": "СП 47.13330.2016",
+      "title": "Инженерные изыскания для строительства. Основные положения",
+      "scope": "программа и результаты изысканий",
+      "card": "https://protect.gost.ru/sp/details/43541aa6-a35d-430a-86ca-55600fb1b4ee",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "01.07.2017",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/1ed7a3a9-258e-4b7a-b16a-504dbe4931f9"
+      ]
+    },
+    {
+      "code": "СП 22.13330.2016",
+      "title": "Основания зданий и сооружений",
+      "scope": "основания и осадки",
+      "card": "https://protect.gost.ru/sp/details/71e96332-a446-4a15-87a0-2db895479f61",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Поправка",
+        "Изменение №5",
+        "Изменение №4",
+        "Изменение №3",
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "17.06.2017",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/0740ce13-a382-4885-90d3-4299aeef083f",
+        "https://protect.gost.ru/sp/changesdetails/194e6d28-d3f1-4702-af90-ba4378e5f815",
+        "https://protect.gost.ru/sp/changesdetails/376cbcc8-fb7a-4e26-aafb-38cadc130fb7",
+        "https://protect.gost.ru/sp/changesdetails/559bec13-0aef-4b90-8466-76fa8ea964d5",
+        "https://protect.gost.ru/sp/changesdetails/988d285b-c82a-4e3c-9681-26714fe1b765",
+        "https://protect.gost.ru/sp/changesdetails/acbefdee-0a55-4893-8bd6-1571c0034b40"
+      ]
+    },
+    {
+      "code": "СП 16.13330.2017",
+      "title": "Стальные конструкции",
+      "scope": "стальные элементы и соединения",
+      "card": "https://protect.gost.ru/sp/details/43076552-945c-4733-81c2-cfbe454e1d6d",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №6",
+        "Поправка",
+        "Изменение №5",
+        "Поправка",
+        "Изменение №4",
+        "Изменение №3",
+        "Поправка",
+        "Изменение №2",
+        "Изменение №1",
+        "Поправка"
+      ],
+      "baseEffectiveFrom": "28.08.2017",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/1da35018-6e02-4f71-8c05-86324f163164",
+        "https://protect.gost.ru/sp/changesdetails/23cdc499-3beb-4a85-ac81-bd597e04c427",
+        "https://protect.gost.ru/sp/changesdetails/41b92572-1512-4998-af5f-368b80c2b4d8",
+        "https://protect.gost.ru/sp/changesdetails/7645d386-fb8d-46a8-8029-d7c0065d778b",
+        "https://protect.gost.ru/sp/changesdetails/86c1bc25-3c5b-437d-9719-1a702daa8338",
+        "https://protect.gost.ru/sp/changesdetails/8b1aa3ce-b4f8-43e3-b505-468f831198af",
+        "https://protect.gost.ru/sp/changesdetails/a7c44cdb-28a1-4927-a2cd-0fc390f104ac",
+        "https://protect.gost.ru/sp/changesdetails/b1e672d4-dd1c-4dd5-9cb5-4a7602b696e9",
+        "https://protect.gost.ru/sp/changesdetails/cf6f6cbe-9b98-4467-be32-4c3f276cfaa8",
+        "https://protect.gost.ru/sp/changesdetails/eef23a02-f562-4212-870b-7ce867aa056e"
+      ]
+    },
+    {
+      "code": "СП 63.13330.2018",
+      "title": "Бетонные и железобетонные конструкции. Основные положения",
+      "scope": "железобетон, трещины и деформации",
+      "card": "https://protect.gost.ru/sp/details/8b67e228-0c9f-4a62-b562-964b3a58c667",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "20.06.2019",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/807cb2a7-bc6d-412a-9551-8ef3927f1fea",
+        "https://protect.gost.ru/sp/changesdetails/8b98e8e6-6de7-458a-9f42-4a644f5dce46"
+      ]
+    },
+    {
+      "code": "СП 24.13330.2021",
+      "title": "Свайные фундаменты",
+      "scope": "свайные основания",
+      "card": "https://protect.gost.ru/sp/details/1e90a34c-6379-4236-8256-38be93e29766",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "15.01.2022",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/192cb623-dac7-46a0-b920-b822a5c4fc05",
+        "https://protect.gost.ru/sp/changesdetails/1a7502b3-91f5-41f3-ad1d-911d802cc3ea"
+      ]
+    },
+    {
+      "code": "СП 115.13330.2016",
+      "title": "Геофизика опасных природных воздействий",
+      "scope": "перечень природных опасностей",
+      "card": "https://protect.gost.ru/sp/details/2457c79d-2b1d-44f6-b6b2-373b4c2bff39",
+      "cardStatus": "Действует",
+      "changeEntries": [],
+      "baseEffectiveFrom": "17.06.2017",
+      "changeUrls": []
+    },
+    {
+      "code": "СП 116.13330.2012",
+      "title": "Инженерная защита территорий, зданий и сооружений от опасных геологических процессов. Основные положения",
+      "scope": "инженерная защита территории",
+      "card": "https://protect.gost.ru/sp/details/d7248e34-f532-42ee-bac9-01cd468ec8dc",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "01.01.2013",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/98baa3ea-a3fb-4239-b9ed-d277eb04ed81",
+        "https://protect.gost.ru/sp/changesdetails/ade6e097-44bd-4308-b7bb-a90dd54a890d"
+      ]
+    },
+    {
+      "code": "ГОСТ 27751-2014",
+      "title": "Надежность строительных конструкций и оснований. Основные положения",
+      "scope": "ответственность и предельные состояния",
+      "card": "https://protect.gost.ru/gost/details/e4eba4be-53ab-4df2-ac3e-2bf10c2bea35",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Поправка",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "01.07.2015",
+      "changeUrls": [
+        "https://protect.gost.ru/gost/changesdetails/0cc74a18-ccd9-4abc-b1d2-5f8cec5166e1",
+        "https://protect.gost.ru/gost/changesdetails/8205b7cf-dc31-41c7-a2e7-aecdc7a5cf07"
+      ]
+    },
+    {
+      "code": "СП 283.1325800.2016",
+      "title": "Объекты строительные повышенной ответственности. Правила сейсмического микрорайонирования",
+      "scope": "сейсмоопасные площадки в пределах области применения СП",
+      "card": "https://protect.gost.ru/sp/details/b407a483-5c0a-41d6-89ba-4b32ce33dda7",
+      "cardStatus": "Действует",
+      "changeEntries": [],
+      "baseEffectiveFrom": "17.06.2017",
+      "changeUrls": []
+    },
+    {
+      "code": "СП 20.13330.2016",
+      "title": "Нагрузки и воздействия",
+      "scope": "нагрузки, воздействия, сочетания",
+      "card": "https://protect.gost.ru/sp/details/bac9e1fe-45f1-401b-8e32-949f4ee27821",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №6",
+        "Изменение №5",
+        "Изменение №4",
+        "Изменение №3",
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "04.06.2017",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/0d7e172f-7dbd-4f77-bd6d-5a66ca26f9ef",
+        "https://protect.gost.ru/sp/changesdetails/1a5a6ff2-93a4-40b0-bc97-526e12b60445",
+        "https://protect.gost.ru/sp/changesdetails/2bfd1441-d243-49cf-a5a8-5c34de838b95",
+        "https://protect.gost.ru/sp/changesdetails/7e4074b2-defc-467a-861c-53dcb95aee65",
+        "https://protect.gost.ru/sp/changesdetails/ae4e2b57-6316-413c-95df-e6dc33f3e616",
+        "https://protect.gost.ru/sp/changesdetails/e26e8b63-c763-4846-a800-a2a79586c725"
+      ]
+    },
+    {
+      "code": "СП 131.13330.2025",
+      "title": "Строительная климатология",
+      "scope": "строительная климатология",
+      "card": "https://protect.gost.ru/sp/details/0634a74e-9f91-4571-82a8-b04c3a9b6c99",
+      "cardStatus": "Действует",
+      "changeEntries": [],
+      "baseEffectiveFrom": "09.09.2025",
+      "changeUrls": []
+    },
+    {
+      "code": "СП 15.13330.2020",
+      "title": "Каменные и армокаменные конструкции",
+      "scope": "каменные и армокаменные конструкции",
+      "card": "https://protect.gost.ru/sp/details/88d859d2-0687-4825-9d5a-004160dce187",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "01.07.2021",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/f73de534-f2be-416e-9ae9-2ac67ceee5e8"
+      ]
+    },
+    {
+      "code": "СП 64.13330.2017",
+      "title": "Деревянные конструкции",
+      "scope": "деревянные конструкции",
+      "card": "https://protect.gost.ru/sp/details/cbac2ac8-70ea-4899-9b3b-1c402a1260d0",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №4",
+        "Изменение №3",
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "28.08.2017",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/41901cab-8286-4611-91ef-7c78d9f34622",
+        "https://protect.gost.ru/sp/changesdetails/5e06b8aa-b2ea-448c-a80b-1da32ce068c1",
+        "https://protect.gost.ru/sp/changesdetails/b5542d34-122f-4a6e-b8c6-1f82e70f7f92",
+        "https://protect.gost.ru/sp/changesdetails/c6c981ba-c0bf-4afa-ac07-eabd982940ca"
+      ]
+    },
+    {
+      "code": "СП 385.1325800.2018",
+      "title": "Защита зданий и сооружений от прогрессирующего обрушения. Правила проектирования. Основные положения",
+      "scope": "прогрессирующее обрушение при применимости",
+      "card": "https://protect.gost.ru/sp/details/5d0f0c4e-7b85-4918-a149-39b6958f1537",
+      "cardStatus": "Действует",
+      "changeEntries": [
+        "Изменение №5",
+        "Изменение №4",
+        "Изменение №3",
+        "Изменение №2",
+        "Изменение №1"
+      ],
+      "baseEffectiveFrom": "06.01.2019",
+      "changeUrls": [
+        "https://protect.gost.ru/sp/changesdetails/574da109-2cc6-4835-868a-776338de5893",
+        "https://protect.gost.ru/sp/changesdetails/9959032e-4b15-428d-a8e1-bd67341e2d78",
+        "https://protect.gost.ru/sp/changesdetails/d49d6cc2-e77d-4716-8673-d47893accf20",
+        "https://protect.gost.ru/sp/changesdetails/e8bf130e-d3bc-4c4e-b8dd-fa48d0f6ba90",
+        "https://protect.gost.ru/sp/changesdetails/fbdadf09-4df7-453b-956a-31d0f28a1815"
+      ]
+    }
+  ]
+}
